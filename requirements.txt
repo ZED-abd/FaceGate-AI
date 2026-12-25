@@ -1,5 +1,5 @@
 # Runtime dependencies for FaceGate AI (local prototype with webcam + VGG19).
-# Recommended Python: 3.10 - 3.12 (for broad TensorFlow/Keras compatibility).
+# Recommended Python: 3.13 (compatible with Python 3.10 - 3.13).
 # Tip: On headless servers without a webcam, opencv-python-headless can replace opencv-python.
 streamlit>=1.36,<2.0
 opencv-python>=4.9,<5.0

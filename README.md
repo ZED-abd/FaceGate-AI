@@ -70,7 +70,7 @@ $$\text{cos}(\mathbf{u}, \mathbf{v}) = \frac{\mathbf{u} \cdot \mathbf{v}}{\|\mat
 | Image I/O & validation | **Pillow**, **NumPy** | Safe decoding, bomb/size limits, RGB conversion |
 | Local logging | **Pandas** | Sanitized CSV simulation log (`simulation_log.csv`, gitignored) |
 | Web UI | **Streamlit** | Non-blocking capture/upload UI + bounded local webcam session |
-| Testing & CI | **Pytest**, **GitHub Actions** | Synthetic/mocked unit tests across Python 3.11 and 3.12 |
+| Testing & CI | **Pytest**, **GitHub Actions** | Synthetic/mocked unit tests across Python 3.11, 3.12, and 3.13 |
 
 > **Correction:** Earlier documentation mentioned `dlib` (and leftover LFS/system config files referenced `*.dat`, `cmake`, and `build-essential`). **`dlib` is not used anywhere in the application** and those leftovers have been removed.
 
@@ -111,7 +111,7 @@ FaceGate-AI/
 
 ## Installation
 
-Python **3.10 – 3.12** is recommended for broad TensorFlow/Keras compatibility.
+Python **3.13** is recommended (compatible with Python **3.10 – 3.13** with TensorFlow 2.20+).
 
 ```bash
 git clone https://github.com/ZED-abd/FaceGate-AI.git
@@ -179,7 +179,7 @@ pytest -v
 ```
 
 ### Continuous Integration
-GitHub Actions ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs on pushes and pull requests to `main` (and `refactor/**`) across Python **3.11** and **3.12**:
+GitHub Actions ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs on pushes and pull requests to `main` (and `refactor/**`) across Python **3.11**, **3.12**, and **3.13**:
 1. Installs `requirements-dev.txt`.
 2. Checks Python syntax with `compileall`.
 3. Runs `pytest -v --cov=src/facegate --cov-report=term-missing` using synthetic images and mocked CV/ML dependencies.

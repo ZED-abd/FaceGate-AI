@@ -239,7 +239,7 @@ def main() -> None:
         st.error(f"Impossible d'initialiser les modèles de vision : {exc}")
         st.info(
             "Vérifiez votre installation locale : `pip install -r requirements.txt` "
-            "(Python 3.10–3.12 recommandé avec TensorFlow et OpenCV)."
+            "(Python 3.13 recommandé ; compatible Python 3.10–3.13)."
         )
         return
 
