@@ -1,8 +1,45 @@
+# Python environments & cache
 venv/
+.venv/
+env/
 __pycache__/
-*.pyc
-.env
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local biometric data (NEVER commit real photos or identity folders)
+Known_faces/*
+!Known_faces/.gitkeep
+data/
+datasets/
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.h5
+*.keras
+*.dat
+
+# Local logs & exports
 log.csv
-Known_faces/**/*.jpg
-Known_faces/**/*.jpeg
-Known_faces/**/*.png
+simulation_log.csv
+*.log
+logs/
+*.csv
+
+# Secrets & local configuration
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+*.crt
+credentials*.json
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

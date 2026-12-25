@@ -1,8 +1,4 @@
-cmake
+# System libraries for OpenCV on Debian/Ubuntu (e.g., Streamlit Community Cloud).
+# Note: dlib build tools (cmake, build-essential) were removed because dlib is not used.
 libglib2.0-0
-libsm6
-libxrender1
-libxext6
-libgl1-mesa-glx
-build-essential
-
+libgl1
