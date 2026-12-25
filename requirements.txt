@@ -1,7 +1,10 @@
-streamlit
-opencv-python
-tensorflow
-numpy
-pillow
-pandas
-scikit-learn
+# Runtime dependencies for FaceGate AI (local prototype with webcam + VGG19).
+# Recommended Python: 3.13 (compatible with Python 3.10 - 3.13).
+# Tip: On headless servers without a webcam, opencv-python-headless can replace opencv-python.
+streamlit>=1.36,<2.0
+opencv-python>=4.9,<5.0
+tensorflow>=2.16,<2.21
+numpy>=1.26,<3.0
+pillow>=10.3,<13.0
+pandas>=2.2,<4.0
+scikit-learn>=1.4,<2.0
